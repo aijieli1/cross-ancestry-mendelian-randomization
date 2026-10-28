@@ -1,3 +1,0 @@
-label	ancestry	reference_ancestry	input_file	output_dir	bfile	plink_bin
-EUR_Ala	EUR	EUR	inputs/eur/alanine.tsv	work/eur/instruments	inputs/ld/EUR/reference	bin/plink
-EUR_T2D	EUR	EUR	inputs/eur/t2d.tsv	work/eur/instruments	inputs/ld/EUR/reference	bin/plink

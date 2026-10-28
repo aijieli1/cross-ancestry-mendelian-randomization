@@ -1,8 +1,6 @@
 inputs/
 work/
 bin/
-.Renviron
 .Rhistory
 .RData
-__pycache__/
-*.log
+.Renviron

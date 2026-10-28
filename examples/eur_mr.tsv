@@ -1,3 +1,0 @@
-label	exposure_file	outcome_file	exposure_name	outcome_name
-EUR_Ala_to_T2D	inputs/eur/unfiltered/Ala.tsv	inputs/eur/outcome_file/EUR/T2D_EUR_ancestry.MAF01.filtered.tsv	Ala	T2D
-EUR_T2D_to_Ala	inputs/eur/unfiltered/T2D.tsv	inputs/eur/outcome_file/EUR/Ala_EUR_metal.txt	T2D	Ala
